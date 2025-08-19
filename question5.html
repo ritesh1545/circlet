@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUESTION 5</title>
+</head>
+
+<body>
+
+
+    <script>
+
+
+        for (let i = 5; i >= 1; i--) {
+            let row = "";
+            for (let space = 1; space < i; space++) {
+                row += "  ";
+            }
+            for (let num = i; num <= 5; num++) {
+                row += num + " ";
+            }
+            for (let num = 4; num >= i; num--) {
+                row += num + " ";
+            }
+            document.write(row);
+            document.write("<br>");
+        }
+
+
+
+
+    </script>
+
+
+</body>
+
+</html>
